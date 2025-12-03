@@ -1,0 +1,51 @@
+.reviews__filters {
+  display: flex;
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-3xl);
+  flex-wrap: wrap;
+}
+
+.reviews__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+@media (max-width: 768px) {
+  .reviews__filters {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-md);
+  }
+
+  .reviews__filters > .search-input {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: none;
+    order: 1;
+  }
+
+  .reviews__filters > .sort-dropdown {
+    grid-column: 1;
+    width: 100%;
+    max-width: none;
+    order: 2;
+  }
+
+  .reviews__filters > .date-range-picker {
+    grid-column: 2;
+    width: 100%;
+    max-width: none;
+    order: 3;
+  }
+
+  .reviews__filters > .filter-reset-button {
+    grid-column: 1 / -1;
+    justify-content: center;
+    order: 4;
+  }
+
+  .reviews__list {
+    align-items: stretch;
+  }
+}

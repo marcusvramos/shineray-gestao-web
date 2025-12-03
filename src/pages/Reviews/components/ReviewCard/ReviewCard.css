@@ -1,0 +1,217 @@
+.review-card {
+  background-color: var(--color-card-bg);
+  border-radius: var(--radius-card);
+  padding: var(--spacing-lg);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.review-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.review-card__user {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.review-card__user-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--review-card-gap-small);
+}
+
+.review-card__name {
+  font-family: 'Outfit', sans-serif;
+  font-weight: var(--font-weight-normal);
+  font-size: var(--font-size-review-name);
+  line-height: var(--line-height-review-name);
+  letter-spacing: var(--letter-spacing-review);
+  color: var(--color-on-surface);
+}
+
+.review-card__date {
+  font-family: 'Outfit', sans-serif;
+  font-weight: var(--font-weight-normal);
+  font-size: var(--font-size-review-date);
+  line-height: var(--line-height-review-date);
+  letter-spacing: var(--letter-spacing-review);
+  color: var(--color-surface-gray);
+}
+
+.review-card__rating-badge {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.review-card__rating-label {
+  font-family: 'Outfit', sans-serif;
+  font-weight: var(--font-weight-normal);
+  font-size: var(--font-size-review-rating-label);
+  line-height: var(--line-height-review-name);
+  letter-spacing: var(--letter-spacing-review);
+  text-align: center;
+  color: var(--color-text-gray);
+}
+
+.review-card__rating-value {
+  display: flex;
+  align-items: center;
+  gap: var(--review-card-gap);
+  font-family: 'Outfit', sans-serif;
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-review-rating-text);
+  line-height: var(--line-height-review-name);
+  letter-spacing: var(--letter-spacing-review);
+  text-align: center;
+  color: var(--color-on-surface);
+}
+
+.review-card__comment {
+  font-family: 'Outfit', sans-serif;
+  font-weight: var(--font-weight-normal);
+  font-size: var(--font-size-review-description);
+  line-height: var(--line-height-review-description);
+  letter-spacing: var(--letter-spacing-review);
+  color: var(--color-on-surface);
+  margin: 0;
+  width: 100%;
+  flex: 1;
+}
+
+.review-card__categories {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin: 0;
+  width: 100%;
+}
+
+.review-card__category {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--review-category-height);
+  gap: var(--spacing-sm);
+  padding: var(--review-category-padding);
+  background-color: var(--color-rating-bg);
+  border-radius: var(--radius-card);
+  font-family: 'Outfit', sans-serif;
+  font-weight: var(--font-weight-normal);
+  font-size: var(--font-size-review-category);
+  line-height: var(--line-height-review-category);
+  letter-spacing: 0;
+  color: var(--color-on-surface);
+}
+
+.review-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: var(--spacing-sm);
+}
+
+.review-card__toggle {
+  display: none;
+  font-family: 'Outfit', sans-serif;
+  font-weight: var(--font-weight-normal);
+  font-size: var(--font-size-review-name);
+  line-height: var(--line-height-review-name);
+  letter-spacing: var(--letter-spacing-review);
+  text-decoration: underline;
+  color: var(--color-on-surface);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.review-card__delete {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  margin-left: auto;
+  font-family: 'Outfit', sans-serif;
+  font-weight: var(--font-weight-normal);
+  font-size: var(--font-size-review-delete);
+  line-height: var(--line-height-review-category);
+  letter-spacing: 0;
+  text-decoration: underline;
+  color: var(--color-star-filled);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .review-card {
+    width: 100%;
+    max-width: 100%;
+    gap: var(--review-card-gap);
+    border-radius: var(--review-card-border-radius-mobile);
+    padding: var(--review-card-padding-mobile);
+  }
+
+  .review-card__header {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: var(--spacing-sm);
+  }
+
+  .review-card__rating-badge {
+    align-self: flex-start;
+    margin-left: auto;
+  }
+
+  .review-card__categories {
+    flex-direction: column;
+    align-items: stretch;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition:
+      max-height var(--transition-slow) ease,
+      opacity var(--transition-slow) ease;
+  }
+
+  .review-card__categories--expanded {
+    max-height: 500px;
+    opacity: 1;
+    margin-top: var(--spacing-sm);
+  }
+
+  .review-card__category {
+    width: 100%;
+    min-width: 100%;
+    max-width: 100%;
+    flex: 1 1 100%;
+  }
+
+  .review-card__footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-sm);
+    margin-top: var(--spacing-sm);
+  }
+
+  .review-card__toggle {
+    display: block;
+    text-align: center;
+  }
+
+  .review-card__delete {
+    text-align: center;
+    margin-left: 0;
+  }
+}

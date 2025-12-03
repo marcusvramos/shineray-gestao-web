@@ -1,0 +1,19 @@
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--review-avatar-size);
+  height: var(--review-avatar-size);
+  border-radius: var(--avatar-border-radius);
+  padding: var(--avatar-padding);
+  background-color: var(--color-outline-variant);
+}
+
+.avatar__initials {
+  font-family: 'Basis Grotesque Pro', sans-serif;
+  font-weight: var(--font-weight-bold);
+  font-size: var(--avatar-font-size);
+  line-height: var(--avatar-line-height);
+  letter-spacing: var(--avatar-letter-spacing);
+  color: var(--color-surface-gray);
+}

@@ -1,0 +1,41 @@
+.scheduling__filters {
+  display: flex;
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-3xl);
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .scheduling__filters {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-md);
+  }
+
+  .scheduling__filters > .search-input {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: none;
+    order: 1;
+  }
+
+  .scheduling__filters > .sort-dropdown {
+    grid-column: 1;
+    width: 100%;
+    max-width: none;
+    order: 2;
+  }
+
+  .scheduling__filters > .date-range-picker {
+    grid-column: 2;
+    width: 100%;
+    max-width: none;
+    order: 3;
+  }
+
+  .scheduling__filters > .filter-reset-button {
+    grid-column: 1 / -1;
+    justify-content: center;
+    order: 4;
+  }
+}

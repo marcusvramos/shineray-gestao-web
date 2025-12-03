@@ -1,0 +1,276 @@
+/* ========================================
+   HEADER COMPONENT
+   ======================================== */
+
+.header {
+  width: 100%;
+  background: var(--color-white);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: var(--header-z-index);
+}
+
+.header__container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  max-width: var(--max-width-container);
+  margin: 0 auto;
+  padding: var(--spacing-lg) var(--spacing-2xl) 0;
+  gap: var(--spacing-2xl);
+}
+
+/* ========================================
+   LOGO SECTION
+   ======================================== */
+
+.header__logo {
+  flex-shrink: 0;
+  padding-bottom: var(--spacing-md);
+}
+
+.header__logo-image {
+  height: auto;
+  width: auto;
+  max-height: var(--header-logo-max-height);
+}
+
+/* ========================================
+   NAVIGATION TABS
+   ======================================== */
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3xl);
+  flex: 1;
+  justify-content: center;
+}
+
+.header__page-title {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Outfit', sans-serif;
+  font-size: var(--font-size-page-title);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-title);
+  color: var(--color-text-primary);
+  margin: 0;
+  padding-bottom: var(--spacing-md);
+}
+
+.header__nav-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--header-nav-link-width);
+  padding: var(--spacing-sm) 0 var(--spacing-md);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+  white-space: nowrap;
+}
+
+.header__nav-link:hover {
+  color: var(--color-text-primary);
+}
+
+.header__nav-link--active {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-semibold);
+}
+
+/* Active tab underline */
+.header__nav-link--active::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: var(--header-nav-underline-height);
+  background: var(--color-primary);
+}
+
+/* ========================================
+   USER PROFILE SECTION
+   ======================================== */
+
+.header__profile {
+  position: relative;
+  flex-shrink: 0;
+  padding-bottom: var(--spacing-md);
+}
+
+.header__profile-button {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: 0;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: opacity var(--transition-fast);
+}
+
+.header__profile-button:hover {
+  opacity: 0.8;
+}
+
+.header__profile-avatar {
+  width: var(--header-profile-avatar-size);
+  height: var(--header-profile-avatar-size);
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.header__profile-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-xs);
+}
+
+.header__profile-name {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  line-height: 1;
+}
+
+.header__profile-role {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  line-height: 1;
+}
+
+.header__profile-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--header-profile-icon-size);
+  width: var(--header-profile-icon-size);
+  height: var(--header-profile-icon-size);
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  transition: transform var(--transition-fast);
+  color: var(--color-text-secondary);
+}
+
+.header__profile-icon svg {
+  flex-shrink: 0;
+}
+
+.header__profile-icon--open {
+  transform: rotate(180deg);
+}
+
+/* ========================================
+   DROPDOWN MENU
+   ======================================== */
+
+.header__dropdown {
+  position: absolute;
+  top: calc(100% + var(--spacing-xs));
+  right: 0;
+  min-width: var(--header-dropdown-min-width);
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.header__dropdown-item {
+  width: 100%;
+  padding: var(--spacing-md) var(--spacing-lg);
+  background: transparent;
+  border: none;
+  text-align: left;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-primary);
+  cursor: pointer;
+  transition: background var(--transition-fast);
+}
+
+.header__dropdown-item:hover {
+  background: var(--color-background-secondary);
+}
+
+/* ========================================
+   MOBILE MENU BUTTON
+   ======================================== */
+
+.header__mobile-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xs);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--color-text-primary);
+  margin-left: auto;
+}
+
+.header__mobile-toggle:hover {
+  opacity: 0.7;
+}
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+
+@media (max-width: 768px) {
+  .header__container {
+    padding: var(--spacing-md) var(--spacing-lg);
+    gap: var(--spacing-lg);
+    align-items: center;
+  }
+
+  .header__logo {
+    padding-bottom: 0;
+  }
+
+  /* Hide desktop nav on mobile */
+  .header__nav--desktop {
+    display: none;
+  }
+
+  .header__page-title {
+    display: none;
+  }
+
+  /* Show mobile toggle */
+  .header__mobile-toggle {
+    display: flex;
+  }
+
+  /* Hide profile on mobile */
+  .header__profile {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .header__container {
+    padding: var(--spacing-sm) var(--spacing-md);
+  }
+
+  .header__profile-avatar {
+    width: var(--header-profile-avatar-size-sm);
+    height: var(--header-profile-avatar-size-sm);
+  }
+
+  .header__profile-icon {
+    min-width: var(--header-profile-icon-size-sm);
+    width: var(--header-profile-icon-size-sm);
+    height: var(--header-profile-icon-size-sm);
+  }
+}

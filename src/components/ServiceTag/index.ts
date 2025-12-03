@@ -1,0 +1,1 @@
+export { ServiceTag } from './ServiceTag';

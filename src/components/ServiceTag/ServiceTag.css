@@ -1,0 +1,24 @@
+.service-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 200px;
+  padding: var(--spacing-service-tag-padding);
+  background-color: var(--color-service-tag-bg);
+  border-radius: var(--radius-card);
+  font-family: 'Poppins', sans-serif;
+  font-size: var(--font-size-service-tag);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-service-tag);
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .service-tag {
+    width: 100%;
+    min-width: 0;
+    justify-content: flex-start;
+    text-align: left;
+  }
+}

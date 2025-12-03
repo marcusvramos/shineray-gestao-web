@@ -1,0 +1,30 @@
+type TrashIconProps = {
+  size?: number;
+  color?: string;
+  className?: string;
+};
+
+export function TrashIcon({
+  size = 16,
+  color = 'var(--color-star-filled)',
+  className,
+}: TrashIconProps) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 16 16"
+      fill="none"
+      className={className}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M3 4H13M12 4V13C12 13.5523 11.5523 14 11 14H5C4.44772 14 4 13.5523 4 13V4M6 4V3C6 2.44772 6.44772 2 7 2H9C9.55228 2 10 2.44772 10 3V4M6.5 7V11M9.5 7V11"
+        stroke={color}
+        strokeWidth="1.2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}

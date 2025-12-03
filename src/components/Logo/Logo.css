@@ -1,0 +1,12 @@
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo__image {
+  display: block;
+  width: var(--auth-logo-width);
+  height: var(--auth-logo-height);
+  opacity: 1;
+}

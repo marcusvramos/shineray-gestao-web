@@ -1,0 +1,319 @@
+:root {
+  /* Colors */
+  --color-primary: #e20613;
+  --color-primary-hover: #c90d17;
+  --color-text: #111827;
+  --color-text-primary: #111827;
+  --color-text-secondary: #6b7280;
+  --color-text-muted: #6b7280;
+  --color-bg: #ffffff;
+  --color-background-secondary: #f9fafb;
+  --color-panel: #ffffff;
+  --color-border: #d1d5db;
+  --color-error: #ef4444;
+  --color-error-bg: #fef2f2;
+  --color-error-border: #fecaca;
+  --color-success: #16a34a;
+  --color-success-bg: #f0fdf4;
+  --color-success-border: #bbf7d0;
+  --color-info-bg: #f9fafb;
+  --color-placeholder: #9ca3af;
+  --color-focus: #9ca3af;
+  --color-gray-100: #f3f4f6;
+  --color-gray-200: #e5e7eb;
+  --color-gray-700: #374151;
+  --color-white: #ffffff;
+  --color-card-bg: #ffffff;
+  --color-services-card-bg: #f9f9f9;
+  --color-service-tag-bg: #ffffff;
+  --color-divider: #e5e7eb;
+  --color-layout-bg: #f3f3f3;
+  --color-outline-variant: #bdbdc3;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 20px;
+  --spacing-2xl: 24px;
+  --spacing-3xl: 32px;
+  --spacing-4xl: 48px;
+  --spacing-card-gap: 16px;
+  --spacing-card-padding: 20px;
+  --spacing-service-gap: 6px;
+  --spacing-service-tag-padding: 10px;
+  --spacing-xxs: 2px;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 10px;
+  --radius-pill: 20px;
+  --radius-card: 10px;
+
+  /* Border Width */
+  --border-width-thin: 1px;
+  --border-width-thick: 2px;
+
+  /* Font Sizes */
+  --font-size-xs: 0.85rem;
+  --font-size-sm: 0.9rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.15rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.75rem;
+  --font-size-3xl: 2rem;
+  --font-size-4xl: 2.5rem;
+  /* Home page specific sizes */
+  --font-size-page-title: 38px;
+  --font-size-page-title-md: 32px;
+  --font-size-page-title-sm: 28px;
+  --font-size-page-title-xs: 24px;
+  --font-size-card-title: 20px;
+  --font-size-info-text: 16.4px;
+  --font-size-service-tag: 14.05px;
+  --font-size-schedule-day: 15px;
+  --font-size-schedule-time: 14px;
+
+  /* Auth Layout */
+  --auth-hero-mobile-height: 284px;
+  --auth-logo-width: 195px;
+  --auth-logo-height: 105px;
+
+  /* Scheduling Status */
+  --color-status-pending: #f9d800;
+  --color-status-confirmed: #16a34a;
+  --color-status-cancelled: #ef4444;
+  --color-status-completed: #3b82f6;
+  --color-status-pending-bg: rgba(249, 216, 0, 0.2);
+  --color-status-pending-text: #c4a600;
+  --color-status-pending-dot: rgba(249, 216, 0, 0.5);
+  --color-status-confirmed-bg: rgba(22, 163, 74, 0.2);
+  --color-status-confirmed-text: #15803d;
+  --color-status-confirmed-dot: rgba(22, 163, 74, 0.5);
+  --color-status-cancelled-bg: rgba(239, 68, 68, 0.2);
+  --color-status-cancelled-text: #b91c1c;
+  --color-status-cancelled-dot: rgba(239, 68, 68, 0.5);
+  --color-status-completed-bg: rgba(59, 130, 246, 0.2);
+  --color-status-completed-text: #1d4ed8;
+  --color-status-completed-dot: rgba(59, 130, 246, 0.5);
+
+  /* Scheduling Table */
+  --color-table-header-bg: #f9f9f9;
+  --font-size-table-header: 11px;
+  --font-size-table-cell: 12px;
+  --font-size-status-tag: 14px;
+
+  /* Mobile Menu */
+  --color-mobile-menu-bg: #000000;
+  --color-mobile-menu-overlay: #000000;
+  --color-mobile-menu-user-bg: #3e3e3e;
+  --color-mobile-menu-backdrop: rgba(0, 0, 0, 0.5);
+  --color-mobile-menu-hover: rgba(255, 255, 255, 0.1);
+  --color-mobile-menu-active: rgba(255, 255, 255, 0.15);
+  --color-mobile-menu-divider: rgba(255, 255, 255, 0.1);
+
+  /* Reviews Page */
+  --color-outline-variant: #bdbdc3;
+  --color-on-surface: #1c1b1b;
+  --color-surface-gray: #4b4f58;
+  --color-text-gray: #aeaeae;
+  --color-rating-bg: #f5f5f5;
+  --color-star-filled: #de040c;
+  --color-star-empty: #ddd9d8;
+  --color-reset-filter: #ea0234;
+  --color-pagination-text: #202224;
+  --color-date-range-in-range: rgba(222, 4, 12, 0.1);
+  --color-date-range-in-range-hover: rgba(222, 4, 12, 0.2);
+  --font-size-review-input: 14px;
+  --font-size-review-rating-label: 12px;
+  --font-size-review-name: 14px;
+  --font-size-review-date: 11px;
+  --font-size-review-rating-text: 12px;
+  --font-size-review-description: 13px;
+  --font-size-review-category: 14px;
+  --font-size-review-delete: 12px;
+  --font-size-pagination: 14px;
+  --font-size-sort-option: 12px;
+  --font-size-avatar: 14px;
+  --line-height-review-name: 120%;
+  --line-height-review-date: 120%;
+  --line-height-review-description: 140%;
+  --line-height-review-category: 10.21px;
+  --line-height-avatar: 140%;
+  --letter-spacing-review: -3%;
+  --review-search-width: 679.5px;
+  --review-period-width: 197px;
+  --review-order-width: 151.5px;
+  --review-input-height: 44px;
+  --review-input-padding: 10px 40px 10px 15px;
+  --review-sort-button-padding: 10px 15px;
+  --review-sort-dropdown-width: 179px;
+  --review-sort-option-height: 33px;
+  --review-sort-option-padding: 9px 15px;
+  --review-reset-padding: 10px 20px;
+  --review-avatar-size: 32px;
+  --review-avatar-padding: 6px 7.5px;
+  --review-avatar-border-radius: 50px;
+  --review-card-gap-xs: 2px;
+  --review-card-gap-sm: 4px;
+  --review-card-height: 150.61904907226562px;
+  --review-category-width: 252.09524536132812px;
+  --review-category-height: 36.619049072265625px;
+  --review-category-padding: 9px 20px;
+  --review-mobile-card-width: 335px;
+  --review-mobile-card-height: 178px;
+  --review-mobile-card-gap: 4px;
+  --review-mobile-card-padding: 14px;
+  --review-mobile-card-border-radius: 15px;
+  --pagination-button-width: 86px;
+  --pagination-button-height: 30px;
+  --pagination-divider-width: 1px;
+  --pagination-border-radius: 8px;
+
+  /* Font Weights */
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 25px 50px rgba(0, 0, 0, 0.25);
+  --shadow-focus: 0 0 0 3px rgba(2, 132, 199, 0.1);
+  --shadow-overlay: linear-gradient(to right, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0));
+
+  /* Backdrop Colors */
+  --color-modal-backdrop: rgba(17, 24, 39, 0.55);
+
+  /* Transitions */
+  --transition-instant: 0.02s ease;
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.2s ease;
+  --transition-slow: 0.3s ease;
+
+  /* Z-Index */
+  --z-index-base: 1;
+  --z-index-dropdown: 100;
+  --z-index-modal: 1000;
+  --z-index-tooltip: 2000;
+
+  /* Layout */
+  --max-width-form: 440px;
+  --max-width-form-sm: 400px;
+  --max-width-container: 1440px;
+
+  /* Home Page Grid */
+  --home-grid-row-1-height: 303px;
+  --home-grid-row-2-height: 196px;
+  --home-photo-height: 229px;
+  --padding-input: 18px;
+  --padding-input-sm: 14px;
+  --checkbox-size: 20px;
+  --checkbox-size-sm: 18px;
+  --input-height-standard: 48px;
+  --input-icon-offset: 40px;
+  --icon-size-sm: 20px;
+  --icon-size-md: 24px;
+  --button-icon-size: 32px;
+  --status-dot-size: 10px;
+  --spinner-size-sm: 16px;
+  --spinner-size-md: 20px;
+  --spinner-size-lg: 24px;
+  --service-tag-min-width: 200px;
+  --search-input-min-width: 200px;
+  --search-input-max-width: 700px;
+  --sort-dropdown-width: 150px;
+  --modal-max-width: 800px;
+  --date-range-calendar-max-width-mobile: 340px;
+  --review-categories-max-height: 500px;
+  --font-size-table-header-mobile: 10px;
+
+  /* Header */
+  --header-logo-max-height: 32px;
+  --header-nav-link-width: 156px;
+  --header-nav-underline-height: 4px;
+  --header-profile-avatar-size: 40px;
+  --header-profile-avatar-size-sm: 32px;
+  --header-profile-icon-size: 28px;
+  --header-profile-icon-size-sm: 24px;
+  --header-dropdown-min-width: 150px;
+  --header-z-index: 100;
+
+  /* Mobile Menu */
+  --mobile-menu-width: 311px;
+  --mobile-menu-close-size: 40px;
+  --mobile-menu-close-icon-size: 20px;
+  --mobile-menu-close-offset: calc(var(--spacing-lg) * -1 - 40px);
+  --mobile-menu-title-size: 26px;
+  --mobile-menu-item-width: 279px;
+  --mobile-menu-item-height: 52px;
+  --mobile-menu-item-text-size: 16px;
+  --mobile-menu-item-text-line-height: 20px;
+  --mobile-menu-item-icon-size: 20px;
+  --mobile-menu-user-width: 279px;
+  --mobile-menu-user-height: 68px;
+  --mobile-menu-user-avatar-size: 32px;
+  --mobile-menu-user-avatar-radius: 84px;
+  --mobile-menu-user-name-size: 15px;
+  --mobile-menu-user-padding: 18px 16px;
+  --mobile-menu-user-gap: 19px;
+  --mobile-menu-logout-text-size: 14px;
+  --mobile-menu-logout-text-line-height: 20px;
+  --mobile-menu-logout-icon-size: 20px;
+  --mobile-menu-opacity: 0.3;
+  --mobile-menu-overlay-opacity: 0.7;
+
+  /* Date Range Picker */
+  --date-range-weekday-size: 11px;
+  --date-range-nav-size: 20px;
+  --date-range-nav-button-size: 32px;
+  --date-range-calendar-width: 280px;
+  --date-range-calendar-max-width: 320px;
+  --date-range-gap: 4px;
+
+  /* Avatar */
+  --avatar-padding: 6px 7.5px;
+  --avatar-font-size: 14px;
+  --avatar-line-height: 140%;
+  --avatar-letter-spacing: -3%;
+  --avatar-border-radius: 50px;
+
+  /* Rating */
+  --rating-stars-gap: 2px;
+
+  /* Review Card */
+  --review-card-gap: 4px;
+  --review-card-gap-small: 2px;
+  --review-card-border-radius-mobile: 15px;
+  --review-card-padding-mobile: 14px;
+  --review-card-category-gap: 4px;
+
+  /* Pagination */
+  --pagination-button-border: 0.6px;
+  --pagination-divider-opacity: 0.7;
+  --pagination-disabled-opacity: 0.4;
+  --pagination-border-radius: 8px;
+
+  /* Effects */
+  --opacity-hover: 0.8;
+  --opacity-hover-alt: 0.7;
+  --opacity-disabled: 0.6;
+  --filter-brighten: brightness(1.05);
+  --transform-press: translateY(1px);
+  --offset-negative-border: -1px;
+  --letter-spacing-base: 0.5px;
+  --letter-spacing-sm: 0.3px;
+  --letter-spacing-title: -0.11px;
+
+  /* Line Heights */
+  --line-height-tight: 100%;
+  --line-height-normal: 120%;
+  --line-height-relaxed: 16.89px;
+  --line-height-service-tag: 12.63px;
+}

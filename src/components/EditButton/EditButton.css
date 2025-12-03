@@ -1,0 +1,26 @@
+.edit-button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  background: none;
+  border: none;
+  color: var(--color-primary);
+  font-family: 'Khand', sans-serif;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  padding: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.edit-button:hover {
+  opacity: var(--opacity-hover);
+}
+
+.edit-button:active {
+  opacity: var(--opacity-hover-alt);
+}
+
+.edit-button span {
+  line-height: 1;
+}

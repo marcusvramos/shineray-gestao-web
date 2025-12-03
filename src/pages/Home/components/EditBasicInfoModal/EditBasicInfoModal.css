@@ -1,0 +1,42 @@
+/* Shared modal styles - using common class names for DRY */
+.edit-modal__content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-lg);
+}
+
+.edit-modal__content > .edit-modal__divider,
+.edit-modal__content > .edit-modal__subtitle,
+.edit-modal__content > .edit-modal__actions {
+  grid-column: 1 / -1;
+}
+
+.edit-modal__divider {
+  height: 1px;
+  background-color: var(--color-divider);
+  margin: var(--spacing-sm) 0;
+}
+
+.edit-modal__subtitle {
+  font-family: 'Khand', sans-serif;
+  font-size: var(--font-size-card-title);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.edit-modal__actions {
+  display: flex;
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-md);
+}
+
+.edit-modal__actions button {
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .edit-modal__content {
+    grid-template-columns: 1fr;
+  }
+}
